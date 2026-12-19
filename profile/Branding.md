@@ -1,6 +1,6 @@
 Logos/Images - https://github.com/Leafbit-Ltd/.github/tree/main/images
 
-The logo is the word "leafbit" in lowercase joined cursive, and the icon is "lb" inside a hand-drawn leaf (changed December 2026). `leafbit-logo.svg`, `leafbit-logo-white.svg` and `leafbit-favicon.svg` are the vector versions. The PNG files keep their old names and sizes.
+The logo is the word "leafbit" in lowercase joined cursive, and the icon is "lb" in the same lettering on a sage rounded square (logo changed 14 December 2026, icon 18 December 2026). `leafbit-logo.svg`, `leafbit-logo-white.svg` and `leafbit-favicon.svg` are the vector versions. The PNG files keep their old names and sizes.
 
 LLM Promt
 ```
